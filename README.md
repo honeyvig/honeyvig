@@ -1,3 +1,5 @@
+⭐ If you would like to buy me a coffee, well thank you very much that is mega kind! : https://www.buymeacoffee.com/honeyvig
+
 - 👋 Hi, I’m @honeyvig 
 - 👀 I’m interested in c#,unity 3d, e-commerce, php, python, ASP, C, C++, ruby,deep learning, AI, ML
 - 🌱 I’m currently learning ...
