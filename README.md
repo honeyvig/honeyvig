@@ -98,7 +98,8 @@ Thank you for supporting independent research, technology development and open-s
                 Boston Dynamics Team
             </div>
         </div>
-</code><code>
+</code>
+<code>
         <div class="testimonial">
             <blockquote>
                 <p><strong>Pepper Bot, SoftBank Robotics:</strong> "I am designed to engage and assist humans in various environments—whether it's a retail space or a healthcare setting. The challenge lies in accurately interpreting the world around me to respond to people effectively. This new AI/ML engineer has brought a fresh wave of innovation to my visual processing abilities. By integrating advanced machine learning models for facial recognition, gesture understanding, and emotion detection, they have greatly enhanced my ability to understand human behavior.
