@@ -55,6 +55,38 @@ You can click the Preview link to take a look at your changes.-->
             </div>
         </div>
 </code><code>
+## 💙 Support My Research & Development
+
+I independently develop projects in Artificial Intelligence, Machine Learning, Software Engineering, Environmental Technology and Autonomous Robotics.
+
+Your voluntary support helps me continue developing open-source projects, researching new technologies, improving software and sharing technical knowledge with the developer community.
+
+### 🌊 Support AI Ocean Guardian
+
+Help support the development of AI-powered marine environmental monitoring, underwater robotics, marine biodiversity protection and ecological restoration research.
+
+### 🤖 Support HoneyVig Projects
+
+Your contribution helps support:
+- Artificial Intelligence and Machine Learning research.
+- Open-source software development.
+- Autonomous robotics and intelligent automation.
+- Environmental technology and research.
+- Technical tutorials and educational resources.
+
+### 💳 Make a Contribution
+
+**Support my independent development work through Razorpay:**
+
+[💙 Support HoneyVig — Pay Securely via Razorpay](https://razorpay.me/@honeyvig?amount=LaORF0cOqXzXsYKdgu1fsg%3D%3D)
+
+Thank you for supporting independent research, technology development and open-source innovation!
+
+**Developer:** HoneyVig  
+**AI & Technology Blog:** https://ai-ml-honeyvig.blogspot.com/  
+**Web Development Blog:** https://honeyvig.blogspot.com/
+[![Support HoneyVig](https://img.shields.io/badge/Support-HoneyVig-blue?style=for-the-badge&logo=razorpay)](https://razorpay.me/@honeyvig?amount=LaORF0cOqXzXsYKdgu1fsg%3D%3D)
+        
         <div class="testimonial">
             <blockquote>
                 <p><strong>Boston Dynamics Team:</strong> "At Boston Dynamics, we have a long history of pushing the boundaries of robotics, and AI/ML engineers play a crucial role in this. The new engineer has impressed us with their profound knowledge of computer vision, particularly in real-time processing. Their work has significantly advanced the capabilities of robots like Atlas, Spot, and others in our lineup.
